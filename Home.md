@@ -3,7 +3,7 @@
 ##Is there GitHub for windows?
 
 > Supported?
-- Yes/No
+- Yes
 
 > Where to download?
-- ??
+- [GitHub for Windows](https://windows.github.com/)
